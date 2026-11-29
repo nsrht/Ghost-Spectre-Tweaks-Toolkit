@@ -3,9 +3,12 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%2011-0078D6)
+![Ghost Spectre](https://img.shields.io/badge/Ghost%20Spectre-Supported-purple)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-![Status](https://img.shields.io/badge/status-experimental-orange)
+![Language](https://img.shields.io/badge/language-Batch%20%2F%20PowerShell-yellow)
+![Status](https://img.shields.io/badge/status-active%20development-orange)
+![Testing](https://img.shields.io/badge/testing-initial%20manual%20tests-blue)
 
 A lightweight, menu-driven Windows customization, maintenance
 and diagnostic toolkit designed primarily for Ghost Spectre
@@ -746,38 +749,87 @@ real-world testing.
 
 ---
 
+
 ## Roadmap
 
-### Version 1.1
+The project will gradually evolve from a simple Windows tweak
+utility into a comprehensive system configuration, diagnostics
+and maintenance toolkit.
 
-- [ ] Individual tweak rollback
-- [ ] Improved registry backup validation
-- [ ] Windows build compatibility detection
-- [ ] System configuration audit
-- [ ] Current tweak status indicators
-- [ ] Improved error reporting
-- [ ] Turkish language support
+### Version 1.1 - Configuration and Control
 
-### Version 1.2
+| Planned Feature | Priority | Status |
+|---|---|---|
+| Real-time ON/OFF status indicators for each tweak | Very High | Planned |
+| Individual rollback for every supported tweak | Very High | Planned |
+| Automatic Ghost Spectre edition detection | High | Planned |
+| Windows build and edition detection | High | Planned |
+| Missing Windows component detection | High | Planned |
+| Improved registry backup validation | High | Planned |
+| Improved error handling and reporting | High | Planned |
+| Turkish and English language selection | Medium | Planned |
 
-- [ ] NVIDIA configuration diagnostics
-- [ ] AMD chipset diagnostics
-- [ ] USB device power configuration audit
-- [ ] Driver package inventory improvements
-- [ ] WebView2 installation validation
-- [ ] Before-and-after diagnostic comparison
-- [ ] Startup application management
+### Version 1.2 - Advanced System Diagnostics
 
-### Version 2.0
+| Planned Feature | Priority | Status |
+|---|---|---|
+| Unnecessary and potentially unused service reporting | High | Planned |
+| Outdated Driver Store package analysis | High | Planned |
+| NVIDIA driver leftover detection | High | Planned |
+| AMD driver leftover detection | High | Planned |
+| Missing application protocol detection improvements | High | Planned |
+| Microsoft Edge and WebView2 installation validation | Medium | Planned |
+| USB device power management diagnostics | Medium | Planned |
+| Background process analysis | Medium | Planned |
+| Scheduled task analysis | Medium | Planned |
+| Startup application analysis | Medium | Planned |
+| Before-and-after system diagnostic comparison | Medium | Planned |
 
-- [ ] Modular tweak profiles
-- [ ] JSON configuration
-- [ ] PowerShell backend
+### Version 1.3 - Configuration Profiles
+
+- [ ] Gaming profile
+- [ ] Desktop profile
+- [ ] Minimal background activity profile
+- [ ] Custom user-defined profiles
+- [ ] Configuration import and export
+- [ ] Windows update compatibility checks
+- [ ] Detection of tweaks reverted by Windows updates
+- [ ] Improved application compatibility diagnostics
+
+### Version 2.0 - Next Generation Toolkit
+
+- [ ] Modular architecture
+- [ ] JSON-based configuration
+- [ ] PowerShell-based backend
 - [ ] Graphical user interface
-- [ ] Per-feature backup and restoration
+- [ ] Advanced system configuration dashboard
 - [ ] Interactive diagnostic recommendations
+- [ ] Individual feature backup and restoration
+- [ ] Detailed operation logging
 
-Roadmap features are planned and are not part of v1.0.0.
+### Development Principles
+
+Future development will prioritize:
+
+- System stability
+- Transparency
+- User control
+- Reversible configuration changes
+- Minimal external dependencies
+- Compatibility with modified Windows installations
+- Preservation of essential Windows functionality
+
+Diagnostic features will report potentially unnecessary
+components before offering any removal or modification options.
+
+No driver, service or system component will be classified
+as unnecessary solely because it is old, inactive or unused
+during a single diagnostic session.
+
+All roadmap features are subject to change.
+
+Planned features are not included in the current release
+unless explicitly stated in the changelog.
 
 ---
 
@@ -836,17 +888,73 @@ See the LICENSE file for details.
 
 ---
 
-## Disclaimer
+## User Responsibility and Backup Policy
 
-This software is provided as-is, without warranty.
+This toolkit provides direct access to Windows configuration,
+registry modifications and system maintenance operations.
 
-Registry and system configuration changes may have
-unexpected effects.
+By using this software, users acknowledge that they are
+responsible for understanding the changes they apply.
 
-Create a backup before applying changes.
+### Backup Responsibility
 
-Use this toolkit at your own risk.
+Users are strongly advised to:
 
+- Create a complete system backup before applying tweaks.
+- Create a Windows restore point where available.
+- Back up important files and personal data.
+- Review each tweak before applying it.
+- Verify compatibility with their Windows installation.
+
+The built-in registry rollback mechanism is provided as
+a convenience feature.
+
+It is not a replacement for a complete system backup,
+disk image or independent recovery solution.
+
+Backup creation, verification, storage and recovery remain
+the responsibility of the user.
+
+### Assumption of Risk
+
+Windows configuration changes may produce different results
+depending on:
+
+- Windows version and build
+- Ghost Spectre edition
+- Hardware configuration
+- Installed applications
+- Device drivers
+- Existing registry settings
+- Previously applied system modifications
+
+Users voluntarily apply all modifications at their own risk.
+
+### Disclaimer
+
+This software is provided "AS IS", without warranty of
+any kind, express or implied.
+
+To the extent permitted by applicable law, the developer
+and contributors shall not be held responsible for:
+
+- Operating system instability
+- System startup failures
+- Application compatibility issues
+- Hardware or driver conflicts
+- Performance degradation
+- Loss of functionality
+- Data loss
+- Failed registry restoration
+- Failed system recovery
+- Direct or indirect damages resulting from software use
+
+Users should not apply modifications they do not understand.
+
+The toolkit is an independent project and is not affiliated
+with Microsoft or the Ghost Spectre development team.
+
+Use this software at your own risk.
 ---
 
 If you find this project useful, consider starring
